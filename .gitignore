@@ -1,0 +1,17 @@
+# 原始数据通过Release附件分发
+/data/Forward_RTM/
+*.zip
+*.7z
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+~$*
+# 可重新计算的大体积输出
+/results/full_gather_comparison/
+/results/bandpass_sensitivity/
+/results/figures/
+/retraining*/
+*.npy
+*.npz
